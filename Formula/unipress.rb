@@ -1,20 +1,20 @@
 class Unipress < Formula
   desc "Compile markdown into PDF, EPUB, DOCX, XLSX, or Typst via a Uniweb foundation"
   homepage "https://unipress.app"
-  version "1.1.39"
+  version "1.1.43"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/uniweb/unipress/releases/download/v#{version}/unipress-darwin-arm64"
-      sha256 "c641d476a908d076b206f48e31ff1c50d5729d90b8353b45e11dd8e390605183"
+      sha256 "804d1beb45695a59b9743d40f6ecdef698adad97efe3d3349af85b40706e2b89"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/uniweb/unipress/releases/download/v#{version}/unipress-linux-x64"
-      sha256 "dedec6768b2943f7f394e437edafc61ef70339598fbb6a193971d89722eb5c30"
+      sha256 "2c5e8e5b5863d71c24e6fb605dd8d6ad6bb42381e6c7b7103de958cd45d154de"
     end
   end
 
